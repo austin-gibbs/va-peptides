@@ -18,9 +18,15 @@ import {
   Sparkles,
 } from "lucide-react";
 import { AddToCartButton } from "@/components/cart/add-to-cart-button";
-import { Pill, PriceTag } from "@/components/primitives";
+import {
+  ImagePlaceholder,
+  Pill,
+  PremiumPageFrame,
+  PriceTag,
+} from "@/components/primitives";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
+import type { HomeImageId } from "@/content/home-images";
 import type { PeptideFrontmatter } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
 
@@ -54,6 +60,13 @@ type Theme = {
   capsuleGradient: string;
   accentSurface: string;
   compareSurface: string;
+};
+
+const PRODUCT_IMAGE_BY_SLUG: Partial<Record<string, HomeImageId>> = {
+  "nad-plus": "featured-nad-plus",
+  tesamorelin: "featured-tesamorelin",
+  "mots-c": "featured-mots-c",
+  "cjc-ipamorelin": "featured-cjc-ipamorelin",
 };
 
 const termCopy: Record<string, Highlight> = {
@@ -586,23 +599,64 @@ function ProductHeroVisual({
   peptide: PeptideFrontmatter;
   theme: Theme;
 }) {
-  return (
-    <div className={cn("relative min-h-[320px] overflow-hidden rounded-[26px] sm:min-h-[420px] xl:min-h-[640px]", theme.heroGradient)}>
-      <div className={cn("absolute inset-0", theme.heroGlow)} />
-      <div className="absolute -left-6 bottom-8 h-40 w-40 rounded-full border border-white/20 bg-white/10 blur-xl" />
-      <div className="absolute bottom-12 right-8 rounded-full border border-white/35 bg-white/15 px-4 py-2 text-xs font-medium uppercase tracking-[0.18em] text-white/85 backdrop-blur">
-        {theme.badge}
-      </div>
-      <div className="absolute right-7 top-6 rounded-full border border-white/40 bg-white/15 px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.18em] text-white backdrop-blur">
-        {peptide.title}
-      </div>
+  const imageId = PRODUCT_IMAGE_BY_SLUG[peptide.slug];
 
-      <div className={cn("absolute left-1/2 top-1/2 h-[74%] w-[82px] -translate-x-1/2 -translate-y-1/2 rounded-[34px] border border-white/55 shadow-[0_28px_70px_rgba(17,28,42,0.22)]", theme.capsuleGradient)}>
-        <div className="absolute left-1/2 top-[8%] h-[20%] w-[52px] -translate-x-1/2 rounded-[16px] bg-[linear-gradient(180deg,#f7f3eb_0%,#efe4cf_100%)]" />
-        <div className="absolute left-1/2 top-[34%] h-[30%] w-[46px] -translate-x-1/2 rounded-[16px] bg-[linear-gradient(180deg,#ffffff_0%,#f9f5ee_100%)] shadow-inner" />
-        <div className="absolute left-1/2 top-[38%] h-[22%] w-[30px] -translate-x-1/2 rounded-[12px] bg-[linear-gradient(180deg,#d3e5aa_0%,#8fa85e_100%)]" />
-        <div className="absolute inset-x-[18px] bottom-[15%] h-[2px] rounded-full bg-black/10" />
-      </div>
+  return (
+    <div
+      className={cn(
+        "relative min-h-[320px] overflow-hidden rounded-[26px] sm:min-h-[420px] xl:min-h-[640px]",
+        theme.heroGradient,
+      )}
+    >
+      <div className={cn("absolute inset-0", theme.heroGlow)} />
+      {imageId ? (
+        <>
+          <ImagePlaceholder
+            id={imageId}
+            maxWidthPx={1400}
+            hideLabel
+            className="h-full w-full !max-w-none"
+            boxClassName="h-full w-full rounded-[26px] border-none bg-transparent"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,23,51,0.08)_0%,rgba(8,23,51,0.18)_40%,rgba(8,23,51,0.46)_100%)]" />
+          <div className="absolute right-7 top-6 rounded-full border border-white/40 bg-white/15 px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.18em] text-white backdrop-blur">
+            {peptide.title}
+          </div>
+          <div className="absolute inset-x-6 bottom-6 rounded-[22px] border border-white/24 bg-white/14 p-5 text-white backdrop-blur-md sm:inset-x-8 sm:bottom-8 sm:p-6">
+            <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-white/80">
+              {theme.badge}
+            </p>
+            <p className="mt-3 max-w-xs font-display text-[1.8rem] leading-[1.02] tracking-[-0.045em] sm:text-[2.2rem]">
+              {peptide.title}
+            </p>
+            <p className="mt-3 max-w-sm text-sm leading-6 text-white/84">
+              {peptide.excerpt}
+            </p>
+          </div>
+        </>
+      ) : (
+        <>
+          <div className="absolute -left-6 bottom-8 h-40 w-40 rounded-full border border-white/20 bg-white/10 blur-xl" />
+          <div className="absolute bottom-12 right-8 rounded-full border border-white/35 bg-white/15 px-4 py-2 text-xs font-medium uppercase tracking-[0.18em] text-white/85 backdrop-blur">
+            {theme.badge}
+          </div>
+          <div className="absolute right-7 top-6 rounded-full border border-white/40 bg-white/15 px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.18em] text-white backdrop-blur">
+            {peptide.title}
+          </div>
+
+          <div
+            className={cn(
+              "absolute left-1/2 top-1/2 h-[74%] w-[82px] -translate-x-1/2 -translate-y-1/2 rounded-[34px] border border-white/55 shadow-[0_28px_70px_rgba(17,28,42,0.22)]",
+              theme.capsuleGradient,
+            )}
+          >
+            <div className="absolute left-1/2 top-[8%] h-[20%] w-[52px] -translate-x-1/2 rounded-[16px] bg-[linear-gradient(180deg,#f7f3eb_0%,#efe4cf_100%)]" />
+            <div className="absolute left-1/2 top-[34%] h-[30%] w-[46px] -translate-x-1/2 rounded-[16px] bg-[linear-gradient(180deg,#ffffff_0%,#f9f5ee_100%)] shadow-inner" />
+            <div className="absolute left-1/2 top-[38%] h-[22%] w-[30px] -translate-x-1/2 rounded-[12px] bg-[linear-gradient(180deg,#d3e5aa_0%,#8fa85e_100%)]" />
+            <div className="absolute inset-x-[18px] bottom-[15%] h-[2px] rounded-full bg-black/10" />
+          </div>
+        </>
+      )}
     </div>
   );
 }
@@ -646,8 +700,7 @@ export function ProductTemplatePage({
   const comparisonPoints = getComparisonPoints(peptide, comparisonProduct);
 
   return (
-    <main className="bg-[#f7f2ec] pb-16 pt-4 md:pb-24 md:pt-6">
-      <div className="mx-auto flex max-w-[1185px] flex-col gap-3 px-4 sm:px-6 lg:px-8">
+    <PremiumPageFrame>
         <section className={sectionShell()}>
           <div className="mx-auto grid max-w-[1144px] gap-6 px-4 pb-8 pt-4 sm:px-8 sm:pb-10 lg:px-10 lg:pb-[60px] xl:grid-cols-[minmax(0,756px)_331px] xl:gap-12">
             <ProductHeroVisual peptide={peptide} theme={theme} />
@@ -1046,8 +1099,7 @@ export function ProductTemplatePage({
             </div>
           </div>
         </section>
-      </div>
-    </main>
+    </PremiumPageFrame>
   );
 }
 

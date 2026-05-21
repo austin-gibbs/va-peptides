@@ -1,20 +1,38 @@
 import Link from "next/link";
+import {
+  PremiumHeroBadge,
+  PremiumPageFrame,
+  premiumSectionShell as sectionShell,
+} from "@/components/primitives/premium-page-shell";
 
 export default function NotFound() {
   return (
-    <main className="min-h-screen bg-brand-cream flex flex-col items-center justify-center px-6">
-      <h1 className="font-display text-6xl font-bold text-brand-navy mb-4">
-        404
-      </h1>
-      <p className="font-body text-brand-muted mb-8">
-        This page doesn&apos;t exist yet.
-      </p>
-      <Link
-        href="/"
-        className="px-6 py-3 rounded-pill bg-brand-navy text-white font-display font-semibold hover:bg-brand-navy/90 transition-colors"
+    <PremiumPageFrame className="min-h-[70vh]">
+      <section
+        className={sectionShell(
+          "flex min-h-[420px] items-center justify-center px-6 py-16 sm:px-10",
+        )}
       >
-        Go home
-      </Link>
-    </main>
+        <div className="max-w-2xl text-center">
+          <PremiumHeroBadge>404</PremiumHeroBadge>
+          <h1 className="mt-6 font-display text-[2.6rem] leading-[0.95] tracking-[-0.06em] text-black sm:text-[3.4rem] md:text-[4.5rem]">
+            This page doesn&apos;t exist yet.
+          </h1>
+          <p className="mx-auto mt-5 max-w-xl text-base leading-7 text-brand-text/68">
+            The route you tried to open is not available in the current preview.
+            Head back to the homepage to continue exploring the new site
+            experience.
+          </p>
+          <div className="mt-8 flex justify-center">
+            <Link
+              href="/"
+              className="inline-flex h-12 items-center rounded-full bg-black px-6 font-display text-sm font-medium text-white transition-colors hover:bg-black/90"
+            >
+              Go home
+            </Link>
+          </div>
+        </div>
+      </section>
+    </PremiumPageFrame>
   );
 }
