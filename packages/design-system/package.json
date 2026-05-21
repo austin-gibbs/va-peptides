@@ -1,0 +1,13 @@
+{
+  "name": "@va-health/design-system",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./src/tokens.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src"
+  ]
+}

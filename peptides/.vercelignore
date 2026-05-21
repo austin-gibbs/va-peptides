@@ -1,0 +1,3 @@
+# Exclude sibling apps — Vercel only needs the peptides workspace
+va-health-v2
+legacy-site

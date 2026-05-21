@@ -1,0 +1,97 @@
+/* -------------------------------------------------------------------------- */
+/* VA Health & Wellness — shared brand design tokens                          */
+/*                                                                            */
+/* Consumed by every app in the monorepo via:                                 */
+/*   @import "tailwindcss";                                                   */
+/*   @import "@va-health/design-system/tokens.css";                           */
+/*                                                                            */
+/* The Tailwind import MUST come first so that the @theme variables here are  */
+/* picked up by Tailwind 4 and exposed as utilities                           */
+/* (e.g. --color-brand-gold becomes `text-brand-gold` / `bg-brand-gold`).     */
+/*                                                                            */
+/* This file intentionally does NOT import Tailwind itself — each app owns    */
+/* its own Tailwind instance.                                                 */
+/* -------------------------------------------------------------------------- */
+@theme {
+  /* Color */
+  --color-brand-gold: #daa75c;
+  --color-brand-gold-light: #e7c491;
+  --color-brand-navy: #02225a;
+  --color-brand-navy-soft: #02225ae6;
+  --color-brand-cream: #f5efe7;
+  --color-brand-sky: #b8cce4;
+  --color-brand-text: #111c2a;
+  --color-brand-muted: #5a6478;
+
+  /* Type — Outfit + Inter must be loaded in each app's <head> via Google
+     Fonts <link> (or self-hosted). The variable names stay in lockstep so
+     utilities like `font-display` / `font-body` resolve identically. */
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Radius — matches the current site's pill/card language */
+  --radius-pill: 1.5rem;
+  --radius-card: 1.5rem;
+
+  /* Container */
+  --container-prose: 70ch;
+  --container-site: 1200px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Base resets                                                                */
+/* -------------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-brand-text);
+    background-color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: var(--color-brand-navy);
+    text-wrap: balance;
+    line-height: 1.15;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Visible focus ring for keyboard users */
+  :focus-visible {
+    outline: 2px solid var(--color-brand-gold);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Reduce motion preference */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Reusable layout utilities                                                  */
+/* -------------------------------------------------------------------------- */
+@layer components {
+  .container-site {
+    @apply mx-auto w-full px-6 md:px-10;
+    max-width: var(--container-site);
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "va-peptides",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "peptides"
+  ]
+}

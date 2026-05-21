@@ -1,0 +1,122 @@
+.float {
+  animation: float 7s ease-in-out infinite;
+}
+
+.floatSlow {
+  animation: floatSlow 10s ease-in-out infinite;
+}
+
+.pulse {
+  animation: pulseGlow 9s ease-in-out infinite;
+}
+
+.gradientShift {
+  background-size: 140% 140%;
+  animation: gradientShift 18s ease-in-out infinite;
+}
+
+.chrome {
+  position: relative;
+  isolation: isolate;
+}
+
+.chrome::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0) 38%);
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+.chrome::after {
+  content: "";
+  position: absolute;
+  inset: auto 18% -22% 18%;
+  height: 120px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0) 72%);
+  filter: blur(24px);
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.chromeInteractive {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+.chromeInteractive:hover {
+  transform: translateY(-6px);
+}
+
+.noise {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.65), transparent 88%);
+  opacity: 0.22;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -16px, 0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes gradientShift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float,
+  .floatSlow,
+  .pulse,
+  .gradientShift,
+  .chromeInteractive {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+
+  .chromeInteractive:hover {
+    transform: none;
+  }
+}

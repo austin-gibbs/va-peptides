@@ -1,0 +1,49 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Dependencies (monorepo: applies at root and all workspaces)
+node_modules/
+
+# Build output (Astro / generic)
+dist/
+.astro/
+.output/
+.cache/
+.turbo/
+.next/
+build/
+
+# Test / coverage
+coverage/
+*.lcov
+
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars
+
+# Misc
+*.tsbuildinfo
+.npm/
+.eslintcache
+
+# Parallel-agent worktrees
+.worktrees/

@@ -1,0 +1,164 @@
+{
+  "hero": {
+    "w": 720,
+    "h": 810,
+    "sourceW": 1440,
+    "sourceH": 1620,
+    "alt": "Calm, athletic person in soft warm window light embodying premium wellness.",
+    "prompt": "Editorial wellness photo: a calm, athletic person in their 30s in soft warm directional daylight (window out of frame, no window visible), neutral linen clothing, holding a glass of water, gaze directed forward or slightly downward (not looking off-camera into a window), set against a softly textured cream interior wall with shallow depth of field. Cream / sand / warm navy palette. Premium, aspirational, no medical or clinical elements, no window in frame. Shot on medium format, color grade matches brand cream #f5efe7 and navy #02225a.",
+    "src": "/images/home/u4592657847_Editorial_wellness_photo_a_calm_athletic_person_i_66527926-70fe-4fbf-b6c9-675fc252ed3d_1.png"
+  },
+  "category-energy-metabolism": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 960,
+    "sourceH": 640,
+    "alt": "Overhead lifestyle still life suggesting morning energy and metabolism.",
+    "prompt": "Overhead lifestyle still life: ceramic mug, halved citrus, leafy greens, polished steel water bottle on a sunlit linen surface. Warm morning energy. No text.",
+    "src": "/images/home/u4592657847_Overhead_lifestyle_still_life_ceramic_mug_halved__7ece97a9-fd4c-446a-a5d2-4b6e37e504cf_3.png"
+  },
+  "category-weight-loss-body-composition": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 960,
+    "sourceH": 640,
+    "alt": "Toned runner mid-stride at golden hour, evoking body composition and performance.",
+    "prompt": "Cinematic close-up of toned shoulder/back of a runner mid-stride at golden hour on a coastal trail. Premium athletic wear in sand tones. No faces visible.",
+    "src": "/images/home/u4592657847_Cinematic_close-up_of_toned_shoulderback_of_a_run_341ddb46-6dd8-4222-b5ea-7e2c6e1e1094_3.png"
+  },
+  "category-recovery-repair": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 1024,
+    "sourceH": 819,
+    "alt": "Person adjusting a knee support brace at home, evoking injury recovery and joint repair.",
+    "prompt": "Person in linen lounge wear stretching by a sunlit window, plants in soft focus background, hands wrapping a knee in a recovery brace. Calm, restorative palette.",
+    "src": "/images/home/category-recovery-repair-joint-support.jpg"
+  },
+  "category-sleep-recovery": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 1024,
+    "sourceH": 819,
+    "alt": "Person sleeping peacefully in linen bedding with soft morning light through sheer curtains, evoking deep sleep and recovery.",
+    "prompt": "Quiet bedroom at dawn: linen bedding, single candle blown out, soft daylight through sheer curtains. Cream and dusty navy palette. No people.",
+    "src": "/images/home/category-sleep-recovery.jpg"
+  },
+  "category-cognitive-mood-support": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 1024,
+    "sourceH": 819,
+    "alt": "Calm workspace with daily planner, pen, water bottle, and soft natural light, evoking focus and cognitive wellness.",
+    "prompt": "Open hardcover journal, pen, ceramic cup of tea on a warm wood desk, sunlight stripes across the surface. Calm, focused, intellectual mood. No screens.",
+    "src": "/images/home/category-cognitive-mood-support.jpg"
+  },
+  "category-hormone-sexual-wellness": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 819,
+    "sourceH": 1024,
+    "alt": "Two hands gently intertwined on rumpled cream linen bedding with soft window light, evoking intimacy and hormone wellness.",
+    "prompt": "Romantic editorial: two hands resting near each other on warm linen sheets, soft window light, subtle gold ring. Tasteful, sophisticated, no nudity. Warm sand and cream palette.",
+    "src": "/images/home/category-hormone-sexual-wellness.jpg"
+  },
+  "category-aesthetic-skin-hair-optimization": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 819,
+    "sourceH": 1024,
+    "alt": "Soft beauty close-up of luminous skin, neck, and collarbone in warm golden light, evoking healthy skin and aesthetic wellness.",
+    "prompt": "Soft beauty close-up: textured close shot of healthy luminous skin and collarbone in warm side light, dewy finish, hair softly falling in frame. Editorial, elegant, gender-neutral.",
+    "src": "/images/home/category-aesthetic-skin-hair-optimization.jpg",
+    "objectPosition": "50% 32%"
+  },
+  "category-longevity-healthy-aging": {
+    "w": 480,
+    "h": 320,
+    "sourceW": 1024,
+    "sourceH": 819,
+    "alt": "Vibrant middle-aged woman jogging on a sunlit park trail with a joyful smile, evoking longevity and healthy aging.",
+    "prompt": "Older adult in their 60s, fit and vibrant, jogging through a sunlit park trail in warm activewear. Joyful, capable, premium wellness mood. Cream and navy color grade.",
+    "src": "/images/home/category-longevity-healthy-aging.jpg"
+  },
+  "how-it-works": {
+    "w": 560,
+    "h": 400,
+    "sourceW": 1120,
+    "sourceH": 800,
+    "alt": "Premium peptide therapy welcome kit with vial and onboarding materials, delivered to your door.",
+    "prompt": "Modern minimal telehealth scene: laptop on a warm wood desk showing a soft-blurred provider video call UI (no readable text), ceramic mug, succulent. Warm daylight. Brand navy accents.",
+    "src": "/images/home/how-it-works-peptide-therapy-home-delivery-welcome-kit.jpg"
+  },
+  "featured-nad-plus": {
+    "w": 480,
+    "h": 560,
+    "sourceW": 819,
+    "sourceH": 1024,
+    "alt": "Premium amber peptide injection vial with a brushed gold cap on a stone pedestal.",
+    "prompt": "Premium product hero of an unbranded amber 10mL injection vial with brushed gold cap on a sand-toned pedestal, soft directional light, subtle warm shadows. Editorial, no syringes, no medical signage.",
+    "src": "/images/home/featured-nad-plus-injection-vial.jpg"
+  },
+  "featured-tesamorelin": {
+    "w": 480,
+    "h": 560,
+    "sourceW": 819,
+    "sourceH": 1024,
+    "alt": "Lean athletic profile in warm light, evoking body composition and strength.",
+    "prompt": "Cinematic portrait of a lean athlete in profile against a navy textured wall, warm rim light, neutral activewear. Strength and composition mood. No faces fully visible.",
+    "src": "/images/home/featured-tesamorelin-body-composition.jpg"
+  },
+  "featured-glow-stack": {
+    "w": 480,
+    "h": 560,
+    "sourceW": 1024,
+    "sourceH": 819,
+    "alt": "Three premium peptide vials on travertine with a botanical sprig, evoking regenerative aesthetics.",
+    "prompt": "Three unbranded glass vials clustered on a polished travertine surface with a single botanical leaf, golden hour light, soft shadows. Premium aesthetic / regenerative mood.",
+    "src": "/images/home/featured-glow-stack-peptide-vials.jpg"
+  },
+  "featured-mots-c": {
+    "w": 480,
+    "h": 560,
+    "sourceW": 819,
+    "sourceH": 1024,
+    "alt": "Chalk-dusted hands on a kettlebell in warm gym light, evoking metabolic fitness and training.",
+    "prompt": "Active lifestyle: hands resting on a kettlebell handle in a sun-drenched private gym, chalk dust suspended in light. Warm tones. Strength and metabolic energy.",
+    "src": "/images/home/featured-mots-c-metabolic-fitness.jpg"
+  },
+  "featured-cjc-ipamorelin": {
+    "w": 480,
+    "h": 560,
+    "sourceW": 1024,
+    "sourceH": 819,
+    "alt": "Person sleeping peacefully in linen bedding with soft morning light, evoking sleep and recovery.",
+    "prompt": "Person sleeping peacefully in linen sheets at dawn, soft window light highlighting recovery and sleep. Calm, restorative palette. No faces fully shown.",
+    "src": "/images/home/featured-cjc-ipamorelin-sleep-recovery.jpg"
+  },
+  "oversight": {
+    "w": 640,
+    "h": 512,
+    "sourceW": 1024,
+    "sourceH": 819,
+    "alt": "A female pharmacist in a white lab coat carefully inspecting a medicine vial in a brightly lit pharmacy stocked with medication shelves.",
+    "prompt": "A licensed pharmacist in a clean, warm-lit modern compounding pharmacy, holding a labeled vial up to inspect under soft daylight. Professional, trustworthy, premium. Brand cream + navy palette. No signage with text.",
+    "src": "/images/home/oversight-medical-pharmacist-vial-inspection.jpg"
+  },
+  "membership": {
+    "w": 560,
+    "h": 420,
+    "sourceW": 1024,
+    "sourceH": 768,
+    "alt": "Flat lay of a premium welcome kit with cream box, navy embossed card, gold journal, and glass vial on warm linen.",
+    "prompt": "Flat lay of a premium welcome kit: cream box, embossed navy welcome card, single glass vial, gold-accent booklet, all on a textured warm linen background. Editorial, aspirational, unboxing energy. No legible text.",
+    "src": "/images/home/membership-premium-welcome-kit.jpg"
+  },
+  "final-cta": {
+    "w": 1440,
+    "h": 520,
+    "sourceW": 2880,
+    "sourceH": 1040,
+    "alt": "Atmospheric ultra-wide background image with soft light and bokeh.",
+    "prompt": "Atmospheric ultra-wide background image: warm soft-focus light streaks across a cream textured surface, subtle gold and navy bokeh, no people, no objects - designed to sit behind white text at low opacity."
+  }
+}
