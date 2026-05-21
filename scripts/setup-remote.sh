@@ -11,12 +11,13 @@ VERCEL_PROJECT="${VERCEL_PROJECT:-va-peptides}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
-if ! command -v gh >/dev/null 2>&1; then
+GH="${GH:-gh}"
+if ! command -v "$GH" >/dev/null 2>&1; then
   echo "Install GitHub CLI: https://cli.github.com"
   exit 1
 fi
 
-if ! gh auth status >/dev/null 2>&1; then
+if ! "$GH" auth status >/dev/null 2>&1; then
   echo "Run: gh auth login"
   exit 1
 fi
@@ -27,7 +28,7 @@ if ! command -v vercel >/dev/null 2>&1; then
 fi
 
 echo "→ Creating GitHub repo ${REPO_OWNER}/${REPO_NAME}..."
-gh repo create "${REPO_OWNER}/${REPO_NAME}" \
+"$GH" repo create "${REPO_OWNER}/${REPO_NAME}" \
   --private \
   --source=. \
   --remote=origin \
